@@ -1,0 +1,140 @@
+{
+  "number": 1,
+  "title": "The Transfer",
+  "description": "Chisom arrives at Federal Unity Secondary School, Calabar. Night prep. A sound in an empty corridor. A junior girl does not come back from the bathroom.",
+  "scenes": [
+    {
+      "id": "title_card",
+      "label": "Historical title card",
+      "videoPrompt": "Dark cinematic background, faded colonial-era paper texture, dramatic low light, dust particles floating, cartoon style, muted gold and black tones",
+      "durationHint": 6,
+      "lines": [
+        {
+          "character": "NARRATOR",
+          "text": "Between 1900 and 1960, over three thousand missionary schools operated across Nigeria. Indigenous languages were forbidden in approximately seventy-three percent of them. Student deaths were attributed to fever. The records were filed. Nothing happened."
+        }
+      ]
+    },
+    {
+      "id": "cold_open_bus",
+      "label": "School bus arrives at FUSS Calabar",
+      "videoPrompt": "A rusted school bus arriving through iron school gates at dusk in Nigeria, colonial-era school buildings with peeling cream paint, bougainvillea vines on perimeter fence, dramatic warm orange sunset light, cartoon animation style, cinematic wide shot, lush and slightly eerie atmosphere",
+      "durationHint": 8,
+      "lines": [
+        {
+          "character": "NARRATOR",
+          "text": "Every school has a name. Every school has a motto. This one has something else too — something older than the motto, older than the building, older than the name that replaced the name it used to have before independence."
+        }
+      ]
+    },
+    {
+      "id": "cold_open_chisom",
+      "label": "Chisom steps off the bus last",
+      "videoPrompt": "A teenage Nigerian girl in school uniform stepping off a bus last, holding a worn letter, looking up at a large school building with quiet intensity, dusk light, cartoon animation style, close-up cinematic shot, slightly ominous mood, warm but darkening sky",
+      "durationHint": 7,
+      "lines": [
+        {
+          "character": "NARRATOR",
+          "text": "Her name is Chisom. She did not come here to make friends."
+        }
+      ]
+    },
+    {
+      "id": "cold_open_sound",
+      "label": "The koi koi sound — cold open sting",
+      "videoPrompt": "Dark empty school corridor at night, moonlight through louvred windows casting long shadows on concrete floor, flickering fluorescent light at the far end, cartoon animation style, extremely atmospheric, no people visible, deep shadow and silence made visual",
+      "durationHint": 8,
+      "lines": [
+        {
+          "character": "NARRATOR",
+          "text": "And then — from the corridor that should have been empty."
+        }
+      ]
+    },
+    {
+      "id": "dormitory_intro",
+      "label": "Junior dormitory — Chisom meets Blessing",
+      "videoPrompt": "Nigerian boarding school dormitory at night, rows of metal bunk beds, girls in school uniforms unpacking boxes, one kerosene lantern casting warm glow, cartoon animation style, lived-in and slightly chaotic, warm intimate lighting against dark exterior windows",
+      "durationHint": 12,
+      "lines": [
+        {
+          "character": "BLESSING",
+          "direction": "from top bunk, not looking up from Bible",
+          "text": "You're going to run out of ink before second week if you write like that every night."
+        },
+        {
+          "character": "CHISOM",
+          "direction": "not looking up from notebook",
+          "text": "I brought four refills."
+        },
+        {
+          "character": "BLESSING",
+          "text": "Four refills."
+        },
+        {
+          "character": "BLESSING",
+          "direction": "pause",
+          "text": "Which subject you go fail that you dey transfer SS2?"
+        },
+        {
+          "character": "CHISOM",
+          "text": "None."
+        },
+        {
+          "character": "BLESSING",
+          "text": "Then wetin bring you here?"
+        },
+        {
+          "character": "CHISOM",
+          "text": "I wanted a change of environment."
+        },
+        {
+          "character": "BLESSING",
+          "direction": "quietly",
+          "text": "That's the most lying thing I've ever heard anybody say with a straight face."
+        }
+      ]
+    },
+    {
+      "id": "prep_hall_sound",
+      "label": "Night prep — the koi koi sound comes",
+      "videoPrompt": "Nigerian boarding school prep hall at night, students at long tables studying by kerosene lanterns and dim fluorescent light, ceiling fans turning slowly, cartoon animation style, warm lamplight against dark windows, tense atmospheric stillness, shadow-heavy",
+      "durationHint": 15,
+      "lines": [
+        {
+          "character": "NARRATOR",
+          "text": "Night prep. Nine forty-five. A junior girl named Shade signs the book and goes to the bathroom. The corridor outside goes quiet."
+        },
+        {
+          "character": "NARRATOR",
+          "text": "Ten oh eight. Shade has not come back. Nobody notices yet."
+        },
+        {
+          "character": "NARRATOR",
+          "text": "And then — from the corridor — a sound that does not match the space it comes from."
+        },
+        {
+          "character": "NARRATOR",
+          "direction": "slow, deliberate",
+          "text": "Koi. Koi. Koi."
+        },
+        {
+          "character": "NARRATOR",
+          "text": "The prep hall goes still. Not silent — still. As if someone has hit pause on every living thing in the room simultaneously."
+        }
+      ]
+    },
+    {
+      "id": "end_card",
+      "label": "End card — the sign-out book",
+      "videoPrompt": "Close-up of an open school sign-out book on a desk, handwritten entries visible, one entry showing a name signed out but return time column left blank, single candle light illuminating the page, cartoon animation style, extreme close-up, deeply unsettling quiet detail",
+      "durationHint": 8,
+      "lines": [
+        {
+          "character": "NARRATOR",
+          "text": "Shade Obi signed out at nine forty-five. The return time column is empty. She is already back in her bunk. Nobody wrote down when she came back. Or if they did — the ink dried in a different colour."
+        }
+      ]
+    }
+  ]
+}
